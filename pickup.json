@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-20 20:42",
+  "updatedAt": "2026-11-27 17:31",
   "title": "『劇場アニメーション「魔法使いの夜」公開記念 ピックアップ召喚』",
   "start": "2026-11-20T18:00:00+09:00",
-  "end": "2026-11-27T12:59:00+09:00",
-  "periodText": "2026/11/20 18:00 ～ 11/27 12:59",
+  "end": "2026-12-04T12:59:00+09:00",
+  "periodText": "2026/11/20 18:00 ～ 12/4 12:59",
   "servants": [],
-  "officialUrl": "https://news.fate-go.jp/2026/11/mahoyo_cp/",
+  "officialUrl": "https://news.fate-go.jp/2026/11/mahoyo_cp_pu/",
   "source": "Fate/Grand Order 公式サイト",
   "autoUpdated": true
 }
